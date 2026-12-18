@@ -1,6 +1,7 @@
 <div align="center">
-
-# TAURUS Droid
+<img src="./assets/banner.jpeg" alt="TAURUS Droid Emulator" height="360"; weight="360"; />
+<br>
+<br>
 
 **One Core. Any Model. Three SIM Tiers.**
 
@@ -10,7 +11,7 @@ A pure Rust multi-model Android emulation core with hot-swappable SIM backendsâ€
 [![Docker](https://img.shields.io/badge/Docker-hosted--sim-00F0FF?style=for-the-badge&logo=docker&logoColor=white&labelColor=0A0A0A)](https://www.docker.com/)
 [![gRPC](https://img.shields.io/badge/gRPC-Tonic%20%7C%20Axum-00F0FF?style=for-the-badge&labelColor=0A0A0A)](https://github.com/hyperium/tonic)
 [![License](https://img.shields.io/badge/License-MIT%20%2F%20Apache--2.0-0B1B3D?style=for-the-badge&labelColor=0A0A0A)](#license)
-[![TAURUS SOFTWARE](https://img.shields.io/badge/By-TAURUS%20SOFTWARE-00F0FF?style=for-the-badge&labelColor=0B1B3D)](#)
+[![TAURUS SOFTWARE](https://img.shields.io/badge/By-TAURUS%20SOFTWARE-00F0FF?style=for-the-badge&labelColor=0B1B3D)](https://github.com/taurus-software-company/About_Us.md)
 
 </div>
 
