@@ -1,7 +1,8 @@
 <div align="center">
-
-# TAURUS Droid
-
+<img src="./assets/banner.jpeg" alt="TAURUS Droid Emulator" height="1080"; weight="900"; />
+ <br>
+ <br>
+ 
 **One Core. Any Model. Three SIM Tiers.**
 
 A pure Rust multi-model Android emulation core with hot-swappable SIM backends—supporting **Physical USB Modems**, **eSIM/eUICC Bridges**, and a **Dockerized `hosted-sim` daemon** over gRPC.
